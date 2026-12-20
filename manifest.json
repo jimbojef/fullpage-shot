@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "fullpage-shot",
+  "version": "1.0.0",
+  "description": "One click: screenshot the open page from top to bottom as a single PNG.",
+  "permissions": ["activeTab", "debugger", "scripting", "downloads", "offscreen"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Full-page screenshot (Alt+Shift+S)" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Full-page screenshot"
+    }
+  },
+  "icons": { "48": "icon48.png", "128": "icon128.png" }
+}
